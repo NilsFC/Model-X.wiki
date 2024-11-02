@@ -7,4 +7,4 @@
 - [Electric: Schematics / PCB](https://github.com/NilsFC/Model-X/tree/main/Electric)
 - [Mechanic: Dimensions / 3D Step files](https://github.com/NilsFC/Model-X/tree/main/Mechanic)
 - [Software: Board software customization](https://github.com/NilsFC/Model-X/wiki/Sotware)
-- Pics
+- [Pics](https://github.com/NilsFC/Model-X/tree/main/Pics)
