@@ -5,6 +5,6 @@
  Here follows a list I would like to cover:
 - [How to: Various useful procedures](https://github.com/NilsFC/Model-X/wiki/How-to)
 - Electric: Schematics / PCB
-- Mechanic: Dimensions / 3D Step files
+- [Mechanic: Dimensions / 3D Step files](https://github.com/NilsFC/Model-X/tree/main/Mechanic)
 - [Software: Board software customization](https://github.com/NilsFC/Model-X/wiki/Sotware)
 - Pics
