@@ -1,7 +1,7 @@
-## UPDATE THE FIRMWARE
+## Update the Firmware
   
 **Grab a Firmware**  
-Just download a suitable firmware from here: [Software](https://github.com/NilsFC/Model-X/tree/main/Software).
+Just download a suitable firmware from here: [Software](https://github.com/NilsFC/Model-X/tree/main/Software).  
 Usually firmware are .UF2 files
 
 **Enter the BOOTLOADER**  
@@ -15,7 +15,7 @@ Copy the .UF2 file, containing the firmware you want to upload, by any method yo
 
 >The controller will the reset automatically at the end of the copy procedure and the new firmware should be active immediately (if not, just cycle the power).
 ---
-## LAYOUT CUSTOMISATION
+## Layout Customisation
 You can select and customize the  keyboard layout with ZMK-Studio UI, eigther by
 - Download and install:  https://github.com/zmkfirmware/zmk-studio/releases
 - Directly online:  https://main.alpha.zmk.studio/
