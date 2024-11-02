@@ -11,7 +11,7 @@ Usually firmware are .UF2 files
 >At this point, a NICENANO (or MIKOTO) disk will show up.
   
 **Upload the firmware**  
-Copy the .UF2 file, containing the firmware you want to upload, by any method you prefer ( drag & drop / copy & paste / send-to)
+Copy to that disk the .UF2 file, containing the firmware you want to upload, by any method you prefer ( drag & drop / copy & paste / send-to)
 
 >The controller will the reset automatically at the end of the copy procedure and the new firmware should be active immediately (if not, just cycle the power).
 ---
