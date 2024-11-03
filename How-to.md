@@ -16,9 +16,7 @@ Copy to that disk the .UF2 file, containing the firmware you want to upload, by 
 >The controller will the reset automatically at the end of the copy procedure and the new firmware should be active immediately (if not, just cycle the power).
 ---
 ## Layout Customisation
-You can select and customize the  keyboard layout with ZMK-Studio UI, eigther by
-- Download and install:  https://github.com/zmkfirmware/zmk-studio/releases
-- Directly online:  https://main.alpha.zmk.studio/
+You can select and customize the  keyboard layout with ZMK-Studio UI, available here: https://zmk.studio/
 
 Actually available layouts are:
  - ANSI 101 Keys: Model M with a "Horizontal" Enter key, such as 1391401 (US);
