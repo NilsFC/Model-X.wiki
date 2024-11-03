@@ -16,6 +16,20 @@ Copy to that disk the .UF2 file, containing the firmware you want to upload, by 
 
 >The controller will the reset automatically at the end of the copy procedure and the new firmware should be active immediately (if not, just cycle the power).
 ---
+## Service functions  
+With stock layout it is possible to achieve some useful funciton with following key combination:
+- **Pause + F1**: Cancel all BT associations
+- **Pause + F5**: Reset the keyboard;
+- **Pause + F6**: Put the keyboard in Bootloader mode;
+  
+On M122, since there's on Pause key, just use the F24 as Pause:
+- **FN24 + FN1**: Cancel all BT associations
+- **FN24 + FN5**: Reset the keyboard;
+- **FN24 + FN6**: Put the keyboard in Bootloader mode;
+
+If above mentioned combination does not work, it's a good idea to check with [ZMK-Studio](https://zmk.studio/) if keys have been remapped to a different behaviour. From ZMK-Studio it's also possible to Restore Stock Settings.
+
+---
 ## Layout Customisation
 You can select and customize the  keyboard layout with ZMK-Studio UI, available here: https://zmk.studio/
 
